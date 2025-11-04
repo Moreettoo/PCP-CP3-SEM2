@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Alexandre",
+    "company": "FIAP",
+    "email": "a@b.com",
+    "stage": "novo",
+    "created": "2025-09-28"
+  },
+  {
+    "name": "João",
+    "company": "Alura",
+    "email": "b@c.com",
+    "stage": "novo",
+    "created": "2025-10-05"
+  },
+  {
+    "name": "Maria",
+    "company": "Alura",
+    "email": "maria@alura.com.br",
+    "stage": "novo",
+    "created": "2025-10-24"
+  }
+]
